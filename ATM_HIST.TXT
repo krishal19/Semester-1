@@ -1,0 +1,9 @@
+4281	Deposit	Rs.50000.00	Balance:50000.00
+4281	Deposit	Rs.1000.00	Balance:51000.00
+4281	Withdraw	Rs.40000.00	Balance:11000.00
+1206	PIN_Changed	Rs.0.00	Balance:11000.00
+1206	Deposit	Rs.40000.00		Balance:51000.00
+1206	Withdraw	Rs.40000.00		Balance:11000.00
+1234tDeposittRs.10000.00ttBalance:10000.00
+1234.2tWithdraw.2tRs.5000.00.2t.2tBalance:5000.00
+1234	Deposit	Rs.5000.00		Balance:10000.00
